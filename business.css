@@ -1,0 +1,40 @@
+body {
+    margin: 30px;
+    text-align: center;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+
+img {
+    width: auto;
+    height: 150px;
+
+}
+
+.bus {
+    border: 3px dotted skyblue;
+    border: none;
+    padding: 22px;
+    display: flex;
+    width: 300px;
+    justify-content: space-around;
+    /* margin-left: auto;
+    margin-right: auto; */
+    margin: auto auto;
+    color: black;
+    background-color: #ddebf8;
+    border-bottom: 5px solid #d8cefe;
+
+}
+
+/* .div2{
+    margin-left: auto;
+    margin-right: auto;
+    border: 2px dotted lightblue;
+    border: none;
+    /* text-align: center; */
+/* }  */
+
+.bus:hover {
+    box-shadow: 5px 5px 5px red;
+}
