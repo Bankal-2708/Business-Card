@@ -1,4 +1,5 @@
 # 👋 Hi, I'm Bankal Mavi
+Author: Bankal Mavi
 
 🎯 **Frontend Developer | Computer Science Student | Virtual Web Dev Intern**
 
